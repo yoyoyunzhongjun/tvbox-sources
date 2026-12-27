@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-28",
+  "note": "EPG 节目单地址清单。应用内置直播清单默认使用第 1 条（dl.51zmt.top）。2026-12-27 盒子实测：epg.pw 与 live.fanmingming.com 均不可达，故未收录；如需国内可用的备用节目单，可在本文件 sources 数组里追加，跑 tools/gen_manifest.py 后提交即可。",
+  "sources": [
+    {
+      "name": "51zmt 央视/卫视 EPG",
+      "url": "https://dl.51zmt.top/dl/e.xml",
+      "format": "xmltv",
+      "enabled": true,
+      "origin": "内置直播清单默认节目单",
+      "verifiedAt": "2026-12-27"
+    }
+  ]
+}

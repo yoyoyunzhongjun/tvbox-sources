@@ -1,0 +1,112 @@
+{
+  "version": 2,
+  "generatedAt": "2026-12-28",
+  "note": "仅收录 2026-12-28 实测可用（搜索关键词返回结果、详情含直链 m3u8/mp4、首个切片可下载）的苹果CMS v10 采集接口，并在 MagicBox M20C 上用 curl 复验域名可达。本轮剔除 3 个连续复测均失败的源、新增 2 个可用源，共 15 条。首次启动导入本地数据库，之后可在「设置 → 源管理」编辑、停用或删除；清单升版只补充缺失地址，不会覆盖或删除用户已有的源（已在旧装机上的失败源需手动停用）。",
+  "sources": [
+    {
+      "name": "电影天堂",
+      "baseUrl": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+      "origin": "LibreTV 双源合集",
+      "verifiedAt": "2026-12-28",
+      "enabled": true
+    },
+    {
+      "name": "量子资源",
+      "baseUrl": "https://cj.lzcaiji.com/api.php/provide/vod",
+      "origin": "LibreTV 双源合集",
+      "verifiedAt": "2026-12-28",
+      "enabled": true
+    },
+    {
+      "name": "极速资源",
+      "baseUrl": "https://jszyapi.com/api.php/provide/vod",
+      "origin": "LibreTV 双源合集",
+      "verifiedAt": "2026-12-28",
+      "enabled": true
+    },
+    {
+      "name": "非凡资源",
+      "baseUrl": "https://api.ffzyapi.com/api.php/provide/vod",
+      "origin": "LibreTV 双源合集",
+      "verifiedAt": "2026-12-28",
+      "enabled": true
+    },
+    {
+      "name": "最大资源",
+      "baseUrl": "https://api.zuidapi.com/api.php/provide/vod",
+      "origin": "LibreTV 双源合集",
+      "verifiedAt": "2026-12-28",
+      "enabled": true
+    },
+    {
+      "name": "速播资源",
+      "baseUrl": "https://subocaiji.com/api.php/provide/vod",
+      "origin": "LibreTV 双源合集",
+      "verifiedAt": "2026-12-28",
+      "enabled": true
+    },
+    {
+      "name": "光速资源",
+      "baseUrl": "https://api.guangsuapi.com/api.php/provide/vod",
+      "origin": "LibreTV 双源合集",
+      "verifiedAt": "2026-12-28",
+      "enabled": true
+    },
+    {
+      "name": "红牛资源",
+      "baseUrl": "https://www.hongniuzy2.com/api.php/provide/vod",
+      "origin": "LibreTV 双源合集",
+      "verifiedAt": "2026-12-28",
+      "enabled": true
+    },
+    {
+      "name": "如意资源",
+      "baseUrl": "https://cj.rycjapi.com/api.php/provide/vod",
+      "origin": "LibreTV 双源合集",
+      "verifiedAt": "2026-12-28",
+      "enabled": true
+    },
+    {
+      "name": "豪华资源",
+      "baseUrl": "https://hhzyapi.com/api.php/provide/vod",
+      "origin": "LibreTV 双源合集",
+      "verifiedAt": "2026-12-28",
+      "enabled": true
+    },
+    {
+      "name": "虎牙资源",
+      "baseUrl": "https://www.huyaapi.com/api.php/provide/vod",
+      "origin": "LibreTV 双源合集",
+      "verifiedAt": "2026-12-28",
+      "enabled": true
+    },
+    {
+      "name": "优质资源",
+      "baseUrl": "https://api.yyzy-tv.vip/inc/apijson.php",
+      "origin": "LibreTV 双源合集",
+      "verifiedAt": "2026-12-28",
+      "enabled": true
+    },
+    {
+      "name": "iKun资源",
+      "baseUrl": "https://ikunzyapi.com/api.php/provide/vod",
+      "origin": "LibreTV 双源合集",
+      "verifiedAt": "2026-12-28",
+      "enabled": true
+    },
+    {
+      "name": "无尽资源",
+      "baseUrl": "https://api.wujinapi.com/api.php/provide/vod",
+      "origin": "qist/tvbox（jsm.json）",
+      "verifiedAt": "2026-12-28",
+      "enabled": true
+    },
+    {
+      "name": "速播资源（备线）",
+      "baseUrl": "https://subocj.com/api.php/provide/vod",
+      "origin": "kototoro-repo-hub（采集接口合集）",
+      "verifiedAt": "2026-12-28",
+      "enabled": true
+    }
+  ]
+}

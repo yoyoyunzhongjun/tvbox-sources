@@ -31,21 +31,21 @@ tools/gen_manifest.py 生成 / 校验 manifest.json 的脚本
 固定入口（`@main`，跟随默认分支最新提交）：
 
 ```
-https://cdn.jsdelivr.net/gh/<USER>/tvbox-sources@main/manifest.json
+https://cdn.jsdelivr.net/gh/yoyoyunzhongjun/tvbox-sources@main/manifest.json
 ```
 
 需要「一次发版、内容永久不变」的地址时，用 tag 形式（发 tag `v2026.12.28` 后）：
 
 ```
-https://cdn.jsdelivr.net/gh/<USER>/tvbox-sources@v2026.12.28/manifest.json
+https://cdn.jsdelivr.net/gh/yoyoyunzhongjun/tvbox-sources@v2026.12.28/manifest.json
 ```
 
 清单文件的地址同理：
 
 ```
-https://cdn.jsdelivr.net/gh/<USER>/tvbox-sources@main/sources.json
-https://cdn.jsdelivr.net/gh/<USER>/tvbox-sources@main/live.json
-https://cdn.jsdelivr.net/gh/<USER>/tvbox-sources@main/epg.json
+https://cdn.jsdelivr.net/gh/yoyoyunzhongjun/tvbox-sources@main/sources.json
+https://cdn.jsdelivr.net/gh/yoyoyunzhongjun/tvbox-sources@main/live.json
+https://cdn.jsdelivr.net/gh/yoyoyunzhongjun/tvbox-sources@main/epg.json
 ```
 
 ### 缓存与刷新
@@ -54,8 +54,8 @@ https://cdn.jsdelivr.net/gh/<USER>/tvbox-sources@main/epg.json
 - 想立刻刷新，调用一次 purge 接口（返回 JSON 里的 `status: finished` 即已回源）：
 
 ```
-https://purge.jsdelivr.net/gh/<USER>/tvbox-sources@main/manifest.json
-https://purge.jsdelivr.net/gh/<USER>/tvbox-sources@main/sources.json
+https://purge.jsdelivr.net/gh/yoyoyunzhongjun/tvbox-sources@main/manifest.json
+https://purge.jsdelivr.net/gh/yoyoyunzhongjun/tvbox-sources@main/sources.json
 ```
 
 - `@tag` / `@<commit>` 地址是不可变缓存，适合「发一版钉死一版」；此时任何刷新都必须发新 tag。
@@ -89,7 +89,7 @@ git push
 
 ```bash
 # 手工指定版本号与地址前缀（脚本推导不到 git remote 时用）
-python tools/gen_manifest.py --version 7 --base-url https://cdn.jsdelivr.net/gh/<USER>/tvbox-sources@main/
+python tools/gen_manifest.py --version 7 --base-url https://cdn.jsdelivr.net/gh/yoyoyunzhongjun/tvbox-sources@main/
 
 # 按 tag 生成地址
 python tools/gen_manifest.py --tag v2026.12.28

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "manifestVersion": 1,
-  "updatedAt": "2026-12-28T02:14:03+08:00",
+  "manifestVersion": 2,
+  "updatedAt": "2026-12-28T02:18:54+08:00",
   "generator": "tools/gen_manifest.py",
   "note": "电视盒子播放器使用的公开源清单聚合入口。应用只需定时拉取本文件，比对 manifestVersion 后按 sha256 校验并下载需要的清单。",
   "files": {
@@ -21,11 +21,11 @@
       "description": "直播源清单（m3u 地址或 asset 离线快照）",
       "path": "live.json",
       "url": "https://cdn.jsdelivr.net/gh/yoyoyunzhongjun/tvbox-sources@main/live.json",
-      "bytes": 1963,
-      "sha256": "52ae8d3ca1965d96c4b06bb4f5f03b89adc477536b6495661d4b82433e1e85f1",
+      "bytes": 2146,
+      "sha256": "8a4a220523a53d90532cf7aa05846f1c14a59f0fbf18d10eb5a1062380a80c7d",
       "count": 3,
-      "contentVersion": 3,
-      "generatedAt": "2026-12-27"
+      "contentVersion": 4,
+      "generatedAt": "2026-12-28"
     },
     "epg": {
       "kind": "epg",

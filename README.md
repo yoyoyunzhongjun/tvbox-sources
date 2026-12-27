@@ -12,7 +12,10 @@ sources.json         点播源清单（苹果 CMS v10 采集接口，字段与�
 live.json            直播源清单（m3u 地址 / asset 离线快照，字段与应用内置 default_live_sources.json 一致）
 epg.json             EPG 节目单地址清单（XMLTV）
 tools/gen_manifest.py 生成 / 校验 manifest.json 的脚本
+tools/README.md      建仓、推送、purge 与校验命令备查
 ```
+
+> **内置清单更新后必须重新生成并推送**：应用 `app/src/main/assets/` 下的 `default_sources.json` / `default_live_sources.json` 一旦改动，要先把它们复制成本仓库的 `sources.json` / `live.json`，再跑一次 `python tools/gen_manifest.py` 刷新 `sha256` 与 `manifestVersion` 并推送，否则应用按新版本号拉到的是旧数据，或被 `sha256` 校验拦下。
 
 ## manifest.json 字段
 

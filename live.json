@@ -1,16 +1,16 @@
 {
-  "version": 3,
-  "generatedAt": "2026-12-27",
-  "note": "2026-12-27 重扫：从 Guovin/iptv-api、vbskycn/iptv、iptv-org/iptv、Kimentanm/aptv、hujingguang/ChinaIPTV 共 2637 条候选里去重后逐条探测 1336 条，只有「m3u8 200 + 首切片 200/206 且 >1KB」两级都通过才收录，最终 261 台（央视 21 / 卫视 36 / 地方 182 / 少儿·纪实 6 / 影视剧 13 / 体育 3），台标与分组沿用上游，剔除 4K/8K 与港台境外台。第 1 条为离线清单（asset://，不联网，261 台），第 2 条是旧 Aptv 远程清单（其 host 101.35.240.114:88 已整体 404，仅 4/69 可播，默认停用，仅老装机保留），第 3 条是 Guovin 聚合远程清单（1619 台，需自行筛选，默认停用）。EPG 仍取 dl.51zmt.top（盒子实测 epg.pw 与 live.fanmingming.com 不可达）。",
+  "version": 4,
+  "generatedAt": "2026-12-28",
+  "note": "2026-12-27 首版：从 Guovin/iptv-api、vbskycn/iptv、iptv-org/iptv、Kimentanm/aptv、hujingguang/ChinaIPTV 共 2637 条候选里去重后逐条探测 1336 条，只有「m3u8 200 + 首切片 200/206 且 >1KB」两级都通过才收录，收录 261 台。2026-12-28 重扫后现行 346 台（央视 36 / 卫视 36 / 地方 249 / 少儿·纪实 7 / 影视剧 15 / 体育 3），规则加严为「连续 10 个切片全部成功 + 首片 <4s + 码率 350–4200kbps」，并在 MagicBox M20C 上用 curl 复验出网可达；台标与分组沿用上游，剔除 4K/8K 与港台境外台。第 1 条为离线清单（asset://，不联网，346 台），第 2 条是旧 Aptv 远程清单（其 host 101.35.240.114:88 已整体 404，仅 4/69 可播，默认停用，仅老装机保留），第 3 条是 Guovin 聚合远程清单（1619 台，需自行筛选，默认停用）。EPG 仍取 dl.51zmt.top（盒子实测 epg.pw 与 live.fanmingming.com 不可达）。",
   "sources": [
     {
-      "name": "央卫视 · 离线清单（261 台）",
+      "name": "央卫视 · 离线清单（346 台）",
       "kind": "m3u",
       "url": "asset://live/verified_cn_2026.m3u",
       "epgUrl": "https://dl.51zmt.top/dl/e.xml",
       "enabled": true,
       "origin": "多源实测合成",
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "snapshotAsset": "live/verified_cn_2026.m3u"
     },
     {

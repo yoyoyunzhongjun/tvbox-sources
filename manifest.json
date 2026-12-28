@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "manifestVersion": 2,
-  "updatedAt": "2026-12-28T02:18:54+08:00",
+  "manifestVersion": 3,
+  "updatedAt": "2026-12-28T17:29:03+08:00",
   "generator": "tools/gen_manifest.py",
   "note": "电视盒子播放器使用的公开源清单聚合入口。应用只需定时拉取本文件，比对 manifestVersion 后按 sha256 校验并下载需要的清单。",
   "files": {
@@ -10,10 +10,10 @@
       "description": "点播源清单（苹果 CMS v10 采集接口）",
       "path": "sources.json",
       "url": "https://cdn.jsdelivr.net/gh/yoyoyunzhongjun/tvbox-sources@main/sources.json",
-      "bytes": 3668,
-      "sha256": "a53d415c16300b319b82042028782893260887f2a8159834f6540e80c567e257",
-      "count": 15,
-      "contentVersion": 2,
+      "bytes": 2247,
+      "sha256": "e9845e145cea0601daaa50067c581a1c98f488150a986d1d94574c402ec8700c",
+      "count": 7,
+      "contentVersion": 3,
       "generatedAt": "2026-12-28"
     },
     "live": {
